@@ -26,7 +26,7 @@ Do not use this skill for creative or marketing copy where voice, emotion, or pe
 - **Consistent terminology:** Pick one term per concept and reuse it across the whole document. Never rotate synonyms (*user / client / visitor*).
 - **Zero AI fluff:** Delete filler transitions, hedge stacking, and marketing adjectives (*robust, seamless, cutting-edge, comprehensive, leverage, cabe destacar, asimismo, en este sentido*). Replace quality claims with concrete facts or delete them.
 - **Preserve modality and facts:** Never turn a hedge or condition (*may, could, requires approval*) into a certainty, and never add facts absent from the source.
-- **Scope discipline:** Keep only what the client or task requests. Cut over-engineering, unrequested SLAs, inflated risk impacts, and internal-only debates. Move unresolved internal topics (tentative owners, open phases, pricing assumptions) to a separate `por-debatir` / `open-questions` document instead of committing them in the deliverable.
+- **Scope discipline:** Keep only what the client or task requests. Cut over-engineering, unrequested SLAs, inflated risk impacts, and internal-only debates. Flag unresolved decisions for the user instead of committing them in the deliverable.
 - **Section introductions:** Open every section and subsection with a short introductory paragraph (1–3 sentences) before any table or list so sections never start abruptly.
 - **Numbered image labels:** Every image MUST have a sequential, numbered descriptive label immediately below it in the same direct, neutral, STE-style tone (no filler or marketing adjectives):
   - Spanish: `*Figura 1. <Descripción directa y concreta de lo que muestra la imagen>.*`
@@ -39,7 +39,7 @@ Do not use this skill for creative or marketing copy where voice, emotion, or pe
 |---|---|
 | Procedure, error message, prompt, or safety text | Apply **Strict** mode (enforce all length caps and strict one-term-one-meaning). |
 | Deliverable, proposal, README, or explanatory prose | Apply **STE-flavored** mode (enforce all structural rules, scope discipline, intros, and image labels; keep natural plain vocabulary). |
-| Unrequested scope, inflated risk, or internal debate | Cut from the deliverable; move open decisions to a separate `por-debatir` / `open-questions` file if worth keeping. |
+| Unrequested scope, inflated risk, or internal debate | Cut from the deliverable and flag open decisions for the user. |
 | Image lacks a caption or uses vague/marketing wording | Add or rewrite a sequential `*Figura N.*` / `*Figure N.*` label describing the concrete content shown. |
 | Shortening a sentence would drop a required condition or number | Keep the longer phrasing and flag it in a `Kept as-is:` note. |
 | User asks "show diff" or "which rules were violated" | Output a Markdown table (`Rule violated | Original | Simplified`) instead of text alone. |
@@ -48,7 +48,7 @@ Do not use this skill for creative or marketing copy where voice, emotion, or pe
 
 1. Read the full source text and any brief or requirements doc to confirm what is actually requested.
 2. Select **Strict** or **STE-flavored** mode internally based on the document type.
-3. Audit scope first: cut redundancies, over-engineering, unrequested commitments, and inflated risk ratings; flag or move open internal topics separately.
+3. Audit scope first: cut redundancies, over-engineering, unrequested commitments, and inflated risk ratings; flag open decisions for the user.
 4. Rewrite sentence by sentence: enforce active voice, sentence length caps, zero semicolons, direct verbs, consistent terms, preserved modality, and zero AI fluff.
 5. Verify document structure: ensure every section and subsection opens with a brief introductory paragraph before lists or tables.
 6. Audit every image: verify sequential numbering (`Figura 1`, `Figura 2`... or `Figure 1`, `Figure 2`...) and direct, neutral descriptive labels.
