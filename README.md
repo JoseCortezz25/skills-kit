@@ -61,6 +61,7 @@ Categories are organizational only. `npx skills add` discovers skills at any dep
 
 ### Utils
 
+- **asd-ste100** — rewrites technical docs and client deliverables using ASD-STE100 structural clarity, realistic scope discipline, section introductions, and numbered descriptive image labels.
 - **goal-prompting** — turns vague requests into strong /goal prompts for coding agents.
 - **harness-creator** — scaffolds or audits a project's AI agent harness from technical research: synchronized agent dirs, path-scoped rules, runtime hooks, and deterministic judges.
 
